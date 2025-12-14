@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* main container start */
+.main {
+    width: 50vw;
+    height: 700px;
+    background-color: rgb(3, 187, 33);
+    margin-top: 50px;
+    margin-left: 150px;
+    position: relative;
+}
+
+/* main container ends */
+
+/* image container starts here  */
+.container {
+    width: 50%;
+    height: 70%;
+    /* border: 1px solid rgb(157, 255, 0) ;
+    border-radius: 2px; */
+    background-color: aliceblue;
+    
+    margin: 0 auto;
+    position: absolute;
+    top: 100px;
+    left: 220px;
+    margin-top: 20px;
+    padding-top: 10%;
+    padding-left: 20%;
+}
+
+.price{color: red;
+    line-height: 150px;
+
+}
+span {font-size: 72px;}
+
+.select h5,li {
+    position: absolute;
+    top: 52%;
+    left: 50%;
+    color:rgb(104, 102, 102) ;
+
+}
+
+.gapple{
+    width: 40px;
+    position: absolute;
+    top: 140%;
+   border: 1px solid black;
+   border-radius: 3px;
+
+}
+
+.yellow-apple{
+     width: 40px;
+    position: absolute;
+    top: 140%;
+    left: 10px;
+  }
+.orange-apple{
+     width: 40px;
+    position: absolute;
+    top: 140%;
+    left: 60px;
+}
+
+.red-apple{
+     width: 40px;
+    position: absolute;
+    top: 140%;
+    left: 110px;
+}
+
+.yellow-apple:hover,.orange-apple:hover,.red-apple:hover {
+     border: 1px solid black;
+   border-radius: 3px;
+
+}
+
+ .img { 
+    height: 60%;
+    background-color: rgb(157, 255, 0);
+    width: 20%;
+    position: absolute;
+    top: 165px;
+    left: 190px;
+    border-radius: 4%;
+    margin-top: 2%;
+} 
+
+img {
+    /* width: 350px; */
+    position: absolute;
+    right: 1px;
+}
+
+
+
+.mini {
+    width: 100%;
+    height: 20%;
+    background-color: rgb(224, 224, 224);
+    position: absolute;
+    bottom: 0;
+    border-radius: 6%;
+
+}
+
+/* mini image 1 */
+
+
+.apple1 img {
+    width: 20%;
+    height: 50%;
+    /* position: absolute;
+    top: 100px; */
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: azure;
+    position: absolute;
+    top: 22px;
+    right: 210px;
+}
+
+/* mini image 2 */
+
+.apple2 img {
+    width: 20%;
+    height: 50%;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: azure;
+    position: absolute;
+    top: 22px;
+    right: 150px;
+}
+
+
+/* mini image 3 */
+
+
+.apple3 img {
+    width: 20%;
+    height: 50%;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: azure;
+    position: absolute;
+    top: 22px;
+    right: 90px;
+}
+
+/* mini image 4 */
+
+
+.apple4 img {
+    width: 50px;
+    height: 50%;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: azure;
+    position: absolute;
+    top: 22px;
+    right: 30px;
+    /* padding-bottom: 5%; */
+}
+
+/* icons  */
+.heart{
+    color:white;
+    font-size: 30px;
+    margin: 10px;
+    
+}
+
+.share{
+    color:white ;
+    font-size:30px ;
+    margin-left: 180px;
+}
+
+/* image container ends here  */
+
+
+
+/* benefits */
+
+.description {position: absolute;
+top: 550px;
+left: 600px;
+}
